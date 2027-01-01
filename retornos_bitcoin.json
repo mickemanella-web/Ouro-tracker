@@ -11,7 +11,8 @@
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "bitcoin": [
     -29.99,
@@ -25,9 +26,10 @@
     -65.3,
     154.23,
     111.53,
-    -7.32
+    -7.32,
+    -44.41
   ],
   "fonte": "yfinance (BTC-USD, precos de fechamento no Yahoo Finance)",
   "primeiro_ano_disponivel": 2014,
-  "atualizado_em": "2026-12-31"
+  "atualizado_em": "2027-01-01"
 }
